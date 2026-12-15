@@ -1,5 +1,5 @@
 #!/bin/sh
-# Install the Headroom top-bar extension for the current user (GNOME Shell 45-49).
+# Install the Headroom top-bar extension for the current user (GNOME Shell 45-50).
 set -eu
 cd "$(dirname "$0")"
 UUID=headroom@local

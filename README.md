@@ -92,7 +92,7 @@ Click the readout to see details per drive (free / total / rate / full in), choo
 **Drives**, and set **Alerts** with one click on the preset buttons. It runs inside
 GNOME Shell, so there's no extra process. It **keeps running on the lock screen**, so
 the alarm still sounds during a long recording; while locked, its menu is read-only.
-It supports GNOME 45–49 and uses `~/.config/headroom/headroom.json`, the same file
+It supports GNOME 45–50 and uses `~/.config/headroom/headroom.json`, the same file
 as `headroom.py`.
 
 ## `headroom.py`: floating widget on any OS
